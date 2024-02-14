@@ -1,0 +1,3 @@
+I have finally won the battle with procrastination and on 14/2/2024 (European Date Format) I have completed this version. It contains sign up feature and autosave after every game, as well as some stuff that will set up the next version.
+
+I am expecting the 1.2 update to come sometime in March. Or April. Right now I will take a break but next week my free time will lessen significally, so I am not sure whether I will have finished it by then. (Not that anyone follows this rep at this point, but you never know ¯\\_(ツ)_/¯ )
