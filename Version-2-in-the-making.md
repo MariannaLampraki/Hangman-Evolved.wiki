@@ -10,4 +10,6 @@ Hello there! Today is **February 6, 2024** and I have made a rough outline of my
 
 * _Version 1.5_: Make it so that the password is not visible to the user. Also, add stuff to the user account, like "Last time played" or "Total hours played". Moreover, add an additional key to the account so that if the user forgets their password, they have to give their key to do so (in case someone _thought_ they had an account with a specific username but didn't and there was someone else who had an account with that username)
 
+* _Version 1.6_: Let the user choose the difficulty (Easy, Medium, Hard) that is based on the number of characters they must guess. Add more phrases. Also, see why some phrases are used more often than others and fix the bug (because it is driving me mad)
+
 This is what I have thought so far. I might add to these versions. Once I have done all of them and patched some stuff, I will rename the latest version as "Version 2.0". However, I will try to fork that first repository or make a different python file so that both Version 1.0 and Version 2.0 exist at the same time. I will think about keeping all the other "sub-versions" in case they are needed.
